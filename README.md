@@ -7,6 +7,21 @@ Saare topics ka short syntax ek file me: **[CHEATSHEET.md](CHEATSHEET.md)** — 
 ## ⬇️ Ek click me download
 **[Poora folder ZIP me download karo](https://github.com/ashudhanda/FEE-2-26CS009-All-Codes/archive/refs/heads/main.zip)**
 Ya upar green **Code** button → **Download ZIP**. Download ke baad unzip karke poora folder VS Code me kholo — sab kuch andar milega.
+## 📦 npm se ek command me
+
+```bash
+npx fee2
+```
+
+Install karne ki bhi zaroorat nahi — ye command `fee2-codes` folder bana degi jisme saare codes honge. Phir us folder ko VS Code me kholo. Package sirf **83 KB** download hota hai.
+
+```bash
+npx fee2 list      # saare 31 codes ki list
+npx fee2 05        # number se code dekho (05 = counter)
+npx fee2 counter   # naam se code dekho
+npm install -g fee2  # hamesha ke liye install karna ho to
+```
+
 ## Structure
 ```
 FEE-2-26CS009-All-Codes/
