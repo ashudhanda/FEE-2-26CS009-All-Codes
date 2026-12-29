@@ -1,6 +1,6 @@
 {
   "name": "fee2",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "FEE-2 (26CS009) all React codes arranged topic-wise - 31 projects. Run npx fee2 to download all codes in one folder.",
   "bin": {
     "fee2": "bin/cli.js"
