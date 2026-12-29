@@ -26,7 +26,7 @@ if (arg === "list" || arg === "--list" || arg === "-l") {
   }
   console.log("\nCode dekhna hai:  npx fee2 05        (number se)");
   console.log("                  npx fee2 counter   (naam se)");
-  console.log("Sab download:     npx fee2           (fee2-codes folder ban jayega)");
+  console.log("Sab download:     npx fee2           (package folder ban jayega)");
 } else if (arg && arg !== "download") {
   const q = arg.toLowerCase();
   const hit = listCodeFiles().find(({ file }) =>
@@ -38,7 +38,7 @@ if (arg === "list" || arg === "--list" || arg === "-l") {
   }
   console.log(fs.readFileSync(hit.full, "utf8"));
 } else {
-  const dest = path.resolve(process.argv[3] || "fee2-codes");
+  const dest = path.resolve(process.argv[3] || "package");
   if (fs.existsSync(dest) && fs.readdirSync(dest).length > 0) {
     console.log(`${dest} pehle se hai aur khaali nahi hai. Dusra naam do: npx fee2 download my-folder`);
     process.exit(1);

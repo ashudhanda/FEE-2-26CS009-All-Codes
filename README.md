@@ -13,7 +13,7 @@ Ya upar green **Code** button → **Download ZIP**. Download ke baad unzip karke
 npx fee2
 ```
 
-Install karne ki bhi zaroorat nahi — ye command `fee2-codes` folder bana degi jisme saare codes honge. Phir us folder ko VS Code me kholo. Package sirf **83 KB** download hota hai.
+Install karne ki bhi zaroorat nahi — ye command `package` folder bana degi jisme saare codes honge. Phir us folder ko VS Code me kholo. Package sirf **103 KB** download hota hai.
 
 ```bash
 npx fee2 list      # saare 31 codes ki list
