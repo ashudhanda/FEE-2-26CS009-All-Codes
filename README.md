@@ -29,9 +29,10 @@ FEE-2-26CS009-All-Codes/
 │   ├── 01-components-and-props/
 │   ├── 02-state-and-hooks/
 │   └── ... (09-testing tak)
-└── projects/    ← chalane ke liye: har project pura Vite app
-    ├── 01-components-and-props/appfirst/
-    └── ...
+├── projects/    ← chalane ke liye: har project pura Vite app
+│   ├── 01-components-and-props/appfirst/
+│   └── ...
+└── my-codes/    ← Brio ke banaye code: 10 coding templates + 30 solutions
 ```
 **Code padhna hai** to `code/` me jao, file par click karo — poora project ek file me khul jayega.
 **Project chalana hai** to `projects/` me us project ki directory me:
@@ -40,6 +41,10 @@ FEE-2-26CS009-All-Codes/
 npm install
 npm run dev
 ```
+## My Codes
+
+Class repo ke alawa jo code maine khud banaya tha, woh [`my-codes/`](my-codes) me hai: **10 coding templates** (to-do, form validation, fetch API, Context cart, custom hook, Router, testing, memo/lazy) aur **30 solution codes** (A1–A18 topic-wise, B1–B12 mixed 10-mark style).
+
 ## Saare codes, topic-wise
 
 ### 01-components-and-props

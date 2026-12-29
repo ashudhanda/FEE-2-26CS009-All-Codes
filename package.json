@@ -1,0 +1,36 @@
+{
+  "name": "fee2",
+  "version": "1.0.0",
+  "description": "FEE-2 (26CS009) all React codes arranged topic-wise - 31 projects. Run npx fee2 to download all codes in one folder.",
+  "bin": {
+    "fee2": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "code",
+    "projects",
+    "README.md",
+    "my-codes",
+    "CHEATSHEET.md"
+  ],
+  "keywords": [
+    "fee-2",
+    "26cs009",
+    "react",
+    "chitkara",
+    "front-end-engineering",
+    "react-hooks",
+    "redux-toolkit",
+    "react-router"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashudhanda/FEE-2-26CS009-All-Codes.git"
+  },
+  "homepage": "https://github.com/ashudhanda/FEE-2-26CS009-All-Codes",
+  "author": "Ashu Dhanda",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=16"
+  }
+}
