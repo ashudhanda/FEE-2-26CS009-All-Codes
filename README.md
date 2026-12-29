@@ -1,5 +1,9 @@
 # FEE-2 (26CS009) — All Codes
 Front End Engineering-II ke saare **31 React projects**, topic-wise arrange kiye hue. File ke naam se hi pata chal jata hai andar kya hai.
+## 📄 Cheat Sheet
+
+Saare topics ka short syntax ek file me: **[CHEATSHEET.md](CHEATSHEET.md)** — hooks, router, Context, RTK, fetch, validation, testing, deployment, sab.
+
 ## ⬇️ Ek click me download
 **[Poora folder ZIP me download karo](https://github.com/ashudhanda/FEE-2-26CS009-All-Codes/archive/refs/heads/main.zip)**
 Ya upar green **Code** button → **Download ZIP**. Download ke baad unzip karke poora folder VS Code me kholo — sab kuch andar milega.
